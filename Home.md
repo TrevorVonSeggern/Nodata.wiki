@@ -1,12 +1,13 @@
 # Welcome to the Nodata wiki!
 
-## NOData - No odata data.
+## NOData - Not only data, but an queryable interface!
 
-This project is created as an _alternative_ to the implementation of OData _v4_.
-There are several problems that this implementation take a different approach than OData's approach:
-1. It does not need a separate model definition (edm builder) for your data schema, and a separate internal odata schema.
-2. It does not boot strap into the startup by default. All routing is handled by your preferred library/framework.
-3. Open, extendable design. If you need a specific implementation for an action, you can make your own class and use just the parts of this library that you need.
+This project is created as an _implementation_ of the OData _v4_ specification.
+
+This projects aims to be easy to implement, opinionated, composable, and configurable. With these design objectives NOData:
+1. Does not need a separate model definition for your class schema.
+2. Does not boot strap into the startup by default. All routing is handled by your preferred library/framework.
+3. Has an open, extendable design. If you need a to change behavior for your application/business needs, a custom derived NOData class can be used where appropriate.
 
 ## This is a new project and we need contributes!
  - Create a pull request, submit a bug, add documentation/unit tests, add another sample project
